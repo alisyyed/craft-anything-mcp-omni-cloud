@@ -6,4 +6,4 @@ RUN if [ -s /tmp/ca_url.txt ]; then curl -fsSL "$(cat /tmp/ca_url.txt)" -o /tmp/
 COPY . /app
 ENV PORT=8787
 EXPOSE 8787
-CMD ["sh", "-c", "python3 cloud_mcp_server.py --host 0.0.0.0 --port ${PORT:-8787}"]
+CMD ["sh", "-c", "python3 craft_anything_mcp_cloud_launcher.py --port ${PORT:-8787}"]
